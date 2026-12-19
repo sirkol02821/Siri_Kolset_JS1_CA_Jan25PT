@@ -62,6 +62,10 @@ window.addEventListener ("load", function (){
             <ul>
                 <li><h3>About us</h3></li>
                 <li><h4><a href="${basePath}/additionalPages/about.html">About Rainy Days</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/about.html#values">Our values and beliefs</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/about.html#certifications">Certifications</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/about.html#FAQ">Product FAQ's</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/about.html#return">Return policy</a></h4></li>
             </ul>
         </section>
         <section>
