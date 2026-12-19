@@ -1,3 +1,5 @@
+const basePath = "/Siri_Kolset_JS1_CA_Jan25PT";
+
 import { updateCartCount } from "./cart.js";
 import { renderCart } from "./cart.js";
 
@@ -7,7 +9,7 @@ window.addEventListener("load", function (){
     header.innerHTML = `
     <nav class="navbar">
         <div class="logo-cart">
-            <a href="/index.html"><img src="/assets/images/logo-light.png" alt="logo of Rainy Days" class="logo"></a>
+            <a href="${basePath}/index.html"><img src="${basePath}/assets/images/logo-light.png" alt="logo of Rainy Days" class="logo"></a>
             <div class="icon-cart">
                 <i class="fa fa-shopping-cart"></i>
                 <span id="cart-count">0</span>
@@ -18,16 +20,16 @@ window.addEventListener("load", function (){
                 <div class="listCart">  
                 </div>
                 <div class="btn">
-                    <a href="/checkout/index.html" class="checkOut">Checkout</a>
+                    <a href="${basePath}/checkout/index.html" class="checkOut">Checkout</a>
                     <button class="close">Close</button>                
                 </div>
             </div>
         </div>
         <ul class="navbar_menu" id="navMenu">
-            <li><a href="/index.html">Our products</a></li>
-            <li><a href="/additionalPages/about.html">About us</a></li>
-            <li><a href="/additionalPages/community.html">Community</a></li>
-            <li><a href="/additionalPages/contact.html">Contact us</a></li>
+            <li><a href="${basePath}/index.html">Our products</a></li>
+            <li><a href="${basePath}/additionalPages/about.html">About us</a></li>
+            <li><a href="${basePath}/additionalPages/community.html">Community</a></li>
+            <li><a href="${basePath}/additionalPages/contact.html">Contact us</a></li>
         </ul>
     </nav>`
     updateCartCount();
@@ -59,29 +61,25 @@ window.addEventListener ("load", function (){
         <section>
             <ul>
                 <li><h3>About us</h3></li>
-                <li><h4><a href="about.html">About Rainy Days</a></h4></li>
-                <li><h4><a href="#values">Our values and beliefs</a></h4></li>
-                <li><h4><a href="#certifications">Certifications</a></h4></li>
-                <li><h4><a href="#FAQ">Product FAQ's</a></h4></li>
-                <li><h4><a href="#return">Return policy</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/about.html">About Rainy Days</a></h4></li>
             </ul>
         </section>
         <section>
             <ul>
                 <li><h3>Contact us</h3></li>
-                <li><h4><a href="contact.html">Customer service</a></h4></li>
-                <li><h4><a href="community.html">Our community</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/contact.html">Customer service</a></h4></li>
+                <li><h4><a href="${basePath}/additionalPages/community.html">Our community</a></h4></li>
                 <li><h2><a href="#"><i class="fa-brands fa-facebook"></i> <i class="fa-brands fa-instagram"></i> <i class="fa-brands fa-youtube"></i></a></li></h2>
                 <li>Follow us on social media and share your adventures!</li>
             </ul>
         </section>
         <section>
             <ul>
-                <li><img src="/assets/images/logo-light.png" alt="logo of Rainy Days" class="logo"></li>
+                <li><img src="${basePath}/assets/images/logo-light.png" alt="logo of Rainy Days" class="logo"></li>
                 <li>Rainy days</li>
                 <li>Sunshine Alley 12,</li>
                 <li>1111 Rainbowville</li>
-                <li>contact@rainydays.com></li>
+                <li>contact@rainydays.com</li>
                 <li>815 493 00</li>
             </ul>
         </section>
