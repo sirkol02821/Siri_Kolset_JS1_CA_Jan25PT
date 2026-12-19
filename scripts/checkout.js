@@ -15,7 +15,7 @@ export function renderOrderSummary(){
             <p>Oh no! Your cart is empty.</p>
             <p>Luckily our webshop is full of items to put in your cart!</p>
             <i class="fa fa-smile-o" aria-hidden="true"></i>
-            <a href="../../index.html" class="secondary-button">Back to webshop</a>
+            <a href="../index.html" class="secondary-button">Back to webshop</a>
         </div>
         `;
         return;
@@ -75,5 +75,5 @@ document
         
         localStorage.removeItem ("cart");
 
-        window.location.href = "/checkout/confirmation/index.html";
+        window.location.href = "./confirmation/index.html";
     });

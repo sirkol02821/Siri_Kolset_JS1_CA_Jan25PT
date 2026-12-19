@@ -1,3 +1,5 @@
+const basePath = "/Siri_Kolset_JS1_CA_Jan25PT";
+
 document.addEventListener ("click", (event) => {
     if (event.target.closest(".icon-cart")){
         document.body.classList.add("showCart");
@@ -40,7 +42,7 @@ export function renderCart(){
         listCart.innerHTML =`
         <div class="empty-cart">
             <p>Oh no! Your cart is empty.</p>
-            <a href="../../index.html" class="secondary-button">To webshop</a>
+            <a href="${basePath}/index.html" class="secondary-button">To webshop</a>
         </div>
         `;
         return;

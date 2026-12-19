@@ -98,11 +98,6 @@ a {
 }
 
 /** Community page specific **/
-.under-construction {
-  color: red;
-  max-width: 1000px;
-  margin: 50px auto;
-}
 .community-hero{
   margin: 0px;
   max-width: 100%;
@@ -115,13 +110,13 @@ a {
   max-width: 70%;
   text-wrap: wrap;
 }
-.commuity-content {
+.community-content {
   margin: auto;
   max-width: 1000px;
 }
 .community {
   position: relative;
-  background-image: url(/assets/images/community/community.png);
+  background-image: url("../../assets/images/community/community.jpeg");
   background-repeat: no-repeat;
   background-size: 100%;
   min-height: 80vh;
@@ -138,15 +133,41 @@ a {
 .community p {
   font-style: italic;
 }
-.facebook__image {
-  background-image: url(/assets/images/community/facebook.jpeg);
+.community-content section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+  margin: 3rem auto;
+}
+.facebook__image,
+.instagram__image,
+.newsletter__image,
+.youtube__image {
   background-size: cover;
-  height: 420px;
-  width: 420px;
+  width: min(100%, 420px);
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   color:var(--color-accent);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.9);
   text-align: center;
-  font-size: 50px;
+  font-size: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.facebook__image {
+  background-image: url("../../assets/images/community/facebook.jpeg");
+}
+.instagram__image {
+  background-image: url("../../assets/images/community/instagram.jpeg");
+}
+.newsletter__image {
+  background-image: url("../../assets/images/community/newsletter.jpeg");
+}
+.youtube__image {
+  background-image: url("../../assets/images/community/youtube.jpeg");
 }
 
 /** Contact page specific **/
@@ -228,6 +249,13 @@ textarea {
 }
 .about h2 {
   text-decoration: underline;
+}
+
+.about ul, .about ol {
+    width: fit-content;
+    margin: 0 auto;
+    text-align: left;
+    padding-left: 1.5rem;
 }
 
 

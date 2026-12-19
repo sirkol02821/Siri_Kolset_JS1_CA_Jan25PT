@@ -57,7 +57,7 @@ function displayProductDetails(data) {
                 <h2>Description</h2>
                 <p class="description">${data.description}</p>
             </div>
-            <a href="/index.html" class="secondary-button">Back to products</a>
+            <a href="../index.html" class="secondary-button">Back to products</a>
         </div>
     `;
     const addButton = document.getElementById ("add-to-cart");
