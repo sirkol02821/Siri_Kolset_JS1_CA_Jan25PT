@@ -1,79 +1,65 @@
-# HTML & CSS Course Assignment
+# Rainy Days - Javascript 1 Course Assignment
 
-## Brief
+## Description
 
-Goal
+Rainy Days is a webshop developed as part of my Front-End Development studies at Noroff. The website displays rain jackets for men and women, with product information retrieved from the Noroff Rainy Days API.
 
-For this resit assignment, your goal is to build an interactive online store using the provided API endpoints. You are required to dynamically retrieve product data and implement features that demonstrate your proficiency in JavaScript and modern web development practices.
+The website is primarily aimed at young and middle-aged adults who enjoy outdoor activities. This target audience is reflected in the emphasis on community engagement and social media.
 
-You may use your existing cross course project code as a starting point or start a
-fresh project if this is not available. We recommend using an existing project as
-styling will not be graded but is nice to have in the final submission.
+## Features
+- **Product filtering:** Users can filter jackets by gender using simple buttons.
+- **API integration:** Product information and images are retrieved dynamically from the Noroff Rainy Days API.
+- **Interactive hover effects:** Buttons and product cards provide visual feedback when hovered over.
+- **Form validation:** The checkout form uses HTML validation to check that required fields contain appropriately formatted information.
+- **Shopping cart:** Users can add products, adjust quantities and view their cart.
+- **Checkout:** A simulated checkout process with an order confirmation page.
 
-Learning Outcomes
-- Has knowledge of the concepts like syntax, program structure, control structures, data types and variables that are used in programming
-- Has knowledge of JavaScript which is used for developing interactive and dynamic web solutions.
-- Has knowledge of JavaScript syntax and structure.
-- Has knowledge of the Document Object Model (DOM).
-- Has knowledge or methods used to make API calls to retrieve data from servers.
+## Built With
+- HTML
+- CSS
+- JavaScript
 
-User Stories
-- As a user, I want to view a list of products on the homepage.
-        List of products fetched from RainyDays API endpoint
+## Getting Started
 
-- As a user, I want to filter products by category, gender or genre.
-        Filter by gender using buttons for "Women's", "Men's" and "All" is possible on the homepage.
+### Installing
+1. Clone or download this repository.
+2. Open the project folder in Visual Studio Code.
 
-- As a user, I want to view a single product page with more detail.
-        product/index.html renders product details according to which product card was selected
-
-- As a user, I want to add a product to my basket.
-        Products can be added to cart using the "Add to Cart" button on product/index.html and quantity can be increased in the cart
-
-- As a user, I want to remove a product from my basket.
-        Products can be removed from cart using the "minus" button, cart is also emptied when the submit button on checkout/index.html is clicked.
-
-- As a user, I want to view a summary of my cart on the checkout page.
-        Summary with basic product details of all products in the cart and shipping cost, and total cost is calculated. 
-
-- As a user, I want to view an order-confirmation screen after checking out.
-        Order summary shows product image, name, price, quantity, shipping cost and total amount 
+### Running
+Open `index.html` using the Live Server extension in Visual Studio Code.
 
 
-Required Pages
+## Live Website
 
-The following pages are required to complete this assignment. You must follow the exact folder and file structure outlined below.
+[View Rainy Days Live Website](https://sirkol02821.github.io/Siri_Kolset_JS1_CA_Jan25PT/index.html)
 
-- Home Page containing product list `/index.html`
-- Product Page showing all details of a specific product `/product/index.html`
-- Checkout Page showing all items in the basket `/checkout/index.html`
-- Confirmation Page showing a thank you message `/checkout/confirmation/index.html`        
+## Portfolio 1 Improvements
+After deploying the website to GitHub Pages, I discovered that several navigation links, images and file paths were broken. For Portfolio 1, I corrected these issues by introducing a base path for shared navigation elements and updating relative paths across the project.
 
-Important Features
-
-This list is a non-exhaustive list of important things to keep in mind before delivery:
-
-- Errors should be handled for the user, such that they are alerted when something goes wrong like an API call.
-- A loading indicator should be shown to the user whenever they are waiting for an asynchronous action to finish.
-- There should be no hard coded product data in your final submission.
-- Although the focus on marking is on JavaScript, the site still needs to be accessible and usable for the user. If we cannot access functionality that has been coded, it will be marked as if the coding was not done.
-- Use `async` instead of `then` syntax for asynchronous actions.
-- Remove all console.log statements before delivery.
-- Ensure your code is properly formatted before delivery.
-
-Delivery
-- GitHub repository with JavaScript code in the default (main/master) branch.
-- Written reflection on the CA process delivered as a PDF document.
+I also improved the Community page by adding additional sections, responsive images and clearer visual styling.
 
 
-List for further development in the future:
-- Community page
-- Order confirmation page:
-        - Add fictional Order ID
-        - Add summary of shipping adress from the input fields in the checkout form
-- Product functions:
-        - size selector
-        - on sale
-        - picture carousel
-- link from products in cart and checkout back to the product
-- empty all items in cart at once (from cart and checkout)
+## Known Issues
+- **Additional pages:** The About, Community and Contact pages were not required for the original JavaScript 1 assignment. These pages contain supplementary content, with some functionality remaining incomplete.
+- **Payment functionality:** Payment options are visual representations only. No actual payments are processed.
+- **Checkout with no items:** Although there is a check whether the cart has any items and there is a message that the cart is empty, it is still possible to complete the checkout with an empty cart. 
+- **Variants:** there is no size selector. A major flaw in a website selling clothes, but as it was not specified in the Course Assignment Brief it was not a priority.  
+
+## Future developments
+- **Community page:** Develop community features to encourage engagement and brand loyalty.
+- **Order confirmation:** Add a fictional order number and a summary of the shipping address.
+- **Product functionality:** Add size selection, visually clear sale indicators and an image carousel.
+- **Cart navigation:** Allow users to open product details directly from the cart.
+- **Cart management:** Allow users to change selected sizes and clear the entire cart.
+
+## Contributing
+This project was developed as an individual course assignment. Suggestions and feedback are welcome through GitHub Issues.
+
+## Contact
+Siri Kolset
+
+[GitHub Profile](https://github.com/sirkol02821)
+
+## Acknowledgements
+- Noroff School of Technology and Digital Media for the project assignment.
+- Noroff Online Shop API for the product data.
